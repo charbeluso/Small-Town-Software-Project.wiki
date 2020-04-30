@@ -1,14 +1,61 @@
 # Meeting #1
 
 **Topic:**
-* Figure out where to start
+* Paperworks are done so we can officially begin
 
 `Date:` April 30th, 2020 - HCI Teams & WebEx Video Calls
 
-`Time:` **9:00 am - 10:00 am**
+`Time:` **9:00 am - 10:30 am**
 
 Participants: Charmaine, Cait, Elisabeth (and Leah during the first 10 minutes for the WebEx call)
 
-Discussion: Paperworks are done so we can officially begin.
+Important Dates:
+* Weekly check-ins (Thursdays)
+* Share general schedule (rough draft of work plan) by Monday, May 4th 
+* Preliminary final deliverable by May 22nd
 
-Name of Product: Small Town Software Project
+Discussion from WebEx with Leah: 
+* Create general schedule
+* They want a tool to take to a community and is ready to use
+* 1st Iteration - Necessary components for the app by May 22nd. We can add other components for later iterations.
+* The app could potentially be used to help with coronavirus data - for coronavirus, sample survey questions could be, "where did you go the most?"
+
+Discussion from HCI Teams Video Call (Charmaine, Cait, Elisabeth):
+* Research first, then come back to talk as a team about what we need to do
+* Set up database - ask Leah if they have one already
+* Link - to download app or direct to website
+* Do we/can we put our app on the AppStore for download?
+* Create app for iPads & website for Other
+* Concern - what is the easiest way to write code for an app then transfer into a website
+
+Research:
+* Figure out how Fitbit gets data offline then uploads data once there is wifi
+* Map API
+* Drawing feature
+* Best framework for cross-platform work 
+
+Tools:
+* Adobe XD - Design Prototypes
+* Github - Project Board & Code Repository
+
+Frontend:
+* Designs
+* Surveys
+* Google Maps API - Offline Option
+* Drawing Tool
+
+Potential Frontend Software:
+* React.js and React Native
+* Electron
+
+Backend:
+* Database
+* Show data on Admin Page
+* Creation of new survey questions
+* Offline data feature (like Fibit)
+
+General Roles (no set role; we will more likely help on both frontend and backend):
+* Charmaine - Frontend
+* Elisabeth - Backend
+* Cait - Frontend
+* Tara
