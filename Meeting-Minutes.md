@@ -3,7 +3,7 @@
 **Topic:**
 * Paperworks are done so we can officially begin
 
-`Date:` April 30th, 2020 - HCI Teams & WebEx Video Calls
+`Date:` April 30th, 2020 - Microsoft Teams & WebEx Video Calls
 
 `Time:` **9:00 am - 10:30 am**
 
@@ -20,7 +20,7 @@ Discussion from WebEx with Leah:
 * 1st Iteration - Necessary components for the app by May 22nd. We can add other components for later iterations.
 * The app could potentially be used to help with coronavirus data - for coronavirus, sample survey questions could be, "where did you go the most?"
 
-Discussion from HCI Teams Video Call (Charmaine, Cait, Elisabeth):
+Discussion from Microsoft Teams Video Call (Charmaine, Cait, Elisabeth):
 * Research first, then come back to talk as a team about what we need to do
 * Set up database - ask Leah if they have one already
 * Link - to download app or direct to website
@@ -59,3 +59,30 @@ General Roles (no set role; we will more likely help on both frontend and backen
 * Elisabeth - Backend
 * Cait - Frontend
 * Tara
+
+# Meeting #2
+
+**Topic:**
+* Rough schedule for the next few weeks
+
+`Date:` May 4th, 2020 - Microsoft Team Video Call
+
+`Time:` **1:00 pm - 1:22 pm**
+
+Participants: Charmaine, Cait, Elisabeth, and Tara
+
+Important Dates:
+* Weekly check-ins with Leah were changed to Fridays at 1pm
+* Video call with the team on Thursday, May 7th at 1pm
+* Preliminary final deliverable by May 22nd
+
+Rough Schedule:
+* May 4th-8th - Research and finalize tools to use for the software
+* May 11th-15th - Implement tools and develop the software
+* May 18th-22nd - Finish the software and finalize it for the preliminary deliverable on May 22nd
+
+Research:
+* Figure out how Fitbit gets data offline then uploads data once there is wifi
+* Map API
+* Drawing feature
+* Best framework for cross-platform work 
