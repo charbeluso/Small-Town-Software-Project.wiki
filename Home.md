@@ -10,4 +10,4 @@ This software application is survey-based to collect data from the general commu
 | Charmaine Beluso    | `charbeluso`             | 
 | Cait Kleinschmidt   | `caitthecaptain`         | 
 | Elisabeth Ama       | `amaelisabeth`           | 
-| Tara Broome         | `t`                      | 
+| Tara Broome         | `tara-nicole`            | 
