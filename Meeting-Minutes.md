@@ -86,3 +86,36 @@ Research:
 * Map API
 * Drawing feature
 * Best framework for cross-platform work 
+
+# Meeting #3
+
+**Topic:**
+* Rough schedule for the next few weeks
+
+`Date:` May 7th, 2020 - Microsoft Team Video Call
+
+`Time:` **1:00 pm - 1:49 pm**
+
+Participants: Charmaine, Cait, Elisabeth, and Tara
+
+Important Dates:
+* Meeting tomorrow (May 8th) with Leah at 1pm
+
+Frontend - Web:
+* HTML, CSS, Javascript
+Frontend - App:
+* Swift
+Backend - Programming Language:
+* Node.js
+Backend - Database:
+* Possibly PouchDB or Realm
+Backend - Server:
+* Figure out MSU's Server
+Testing:
+* Jest - Javascript, Travis CI
+Map:
+* Leaflet (Possible alternatives - OpenStreetMap & Google Maps)
+
+Questions:
+* Is there a complete list of specific questions you want on the survey?
+* How do we connect to ITS Servers?
