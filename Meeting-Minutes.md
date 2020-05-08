@@ -119,3 +119,20 @@ Map:
 Questions:
 * Is there a complete list of specific questions you want on the survey?
 * How do we connect to ITS Servers?
+
+# Meeting #4
+
+**Topic:**
+* Project check-in
+
+`Date:` May 8th, 2020 - WebEx
+
+`Time:` **1:00 pm - 1:10 pm**
+
+Participants: Leah, Charmaine, Cait, Elisabeth, and Tara
+
+Discussion:
+* We told Leah about the general tools we are planning to use for the software.
+* Leah will give us access to their servers to store the data.
+* Leah will send us questions for the survey.
+* We can start filling out the paperwork now, but it is typically signed after the product is delivered.
