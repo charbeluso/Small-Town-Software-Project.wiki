@@ -101,13 +101,14 @@ Participants: Charmaine, Cait, Elisabeth, and Tara
 Important Dates:
 * Meeting tomorrow (May 8th) with Leah at 1pm
 
+Tools:
 * Frontend - Web: HTML, CSS, Javascript
 * Frontend - App: Swift
 * Backend - Programming Language: Node.js
 * Backend - Database: Possibly PouchDB or Realm
 * Backend - Server: Figure out MSU's Server
 * Testing: Jest - Javascript, Travis CI
-* Map: Leaflet (Possible alternatives - OpenStreetMap & Google Maps)
+* Map: Leaflet (Possible alternatives - OpenStreetMap, Google Maps, MapBox, Apple Maps)
 
 Questions:
 * Is there a complete list of specific questions you want on the survey?
