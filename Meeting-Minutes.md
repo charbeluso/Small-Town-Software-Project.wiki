@@ -130,3 +130,39 @@ Discussion:
 * Leah will give us access to their servers to store the data.
 * Leah will send us questions for the survey.
 * We can start filling out the paperwork now, but it is typically signed after the product is delivered.
+
+# Meeting #5
+
+**Topic:**
+* Web/App Development Update
+
+`Date:` May 14th, 2020 - Microsoft Teams Video Call
+
+`Time:` **1:00 pm - 1:25 pm**
+
+Participants: Charmaine, Cait, Elisabeth, and Tara
+
+Discussion:
+* Tara - database created with pgadmin (SQLite?)
+* Charmaine - finish basic survey & map question on Swift
+* Elisabeth - help on iOS backend/Swift stuff
+* Cait - basic HTML survey website
+* Research more on the map
+* Admin - website only first, then on app later if needed
+
+Questions for Leah:
+* What kind of questions does she want: checkbox, radio buttons, text input, or other specific types of questions
+* How does she want the results saved?
+* Is there an update on the server?
+
+What we've done so far:
+* Database done
+* Skeleton survey for website
+* Started iOS
+
+Work on:
+* iOS - Elisabeth & Charmaine
+* Admin Page (Website) - Cait
+* Polish up Website - Cait
+* Link Database with Website - Tara & Cait
+* Map - Everyone
