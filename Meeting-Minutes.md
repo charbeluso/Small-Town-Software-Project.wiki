@@ -154,6 +154,7 @@ Questions for Leah:
 * What kind of questions does she want: checkbox, radio buttons, text input, or other specific types of questions
 * How does she want the results saved?
 * Is there an update on the server?
+* Does she want the app on the App Store or just upload it to the iPads?
 
 What we've done so far:
 * Database done
@@ -166,3 +167,29 @@ Work on:
 * Polish up Website - Cait
 * Link Database with Website - Tara & Cait
 * Map - Everyone
+
+# Meeting #6
+
+**Topic:**
+* Weekly Check-in
+
+`Date:` May 14th, 2020 - WebEx
+`Time:` **1:00 pm - 1:20 pm**
+
+Participants: Leah, Charmaine, Cait, Elisabeth, and Tara
+
+Discussion:
+* Inventor Disclosure Form - Leah will fill it out & send it to us to sign
+* Bill gave us permission to the server & Leah will send us a link to it after the meeting
+* Updated Leah on what we worked on so far and what is next to do
+* Upload app to App Store vs. website link
+   * iPads - work offline | Websites - work only with internet access
+   * Our main focus will be to use the website link so that it can be remotely accessible to all users when there aren't enough iPads
+* Leah - "It's interesting to see how communities are coping during the pandemic" 
+   * Be able to add questions about the influence of the pandemic
+   * Don't necessarily need a map feature, but could draw on it if the user needs to explain something
+* Swap out the map for another image - add image question; add as another type of question during admin mode
+* How to save the results: Immediate vs. Delayed & Big Table vs. One-by-One
+   * Immediate vs. Delayed: More beneficial to see the results immediately - you don't have to go back to the office to see the data; you can see the results at the meeting
+   * Big Table vs. One-by-One: Easier to see the results in a big table
+* Security of the app - Cait will work on this
