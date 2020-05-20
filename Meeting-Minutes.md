@@ -199,7 +199,7 @@ Discussion:
 **Topic:**
 * Weekly Check-in
 
-`Date:` May 20th, 2020 - WebEx
+`Date:` May 20th, 2020 - Microsoft Teams Video Call
 `Time:` **1:00 pm - 1:21 pm**
 
 Participants: Charmaine, Cait, Elisabeth, and Tara
