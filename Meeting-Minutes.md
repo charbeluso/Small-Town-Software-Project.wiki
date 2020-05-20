@@ -193,3 +193,24 @@ Discussion:
    * Immediate vs. Delayed: More beneficial to see the results immediately - you don't have to go back to the office to see the data; you can see the results at the meeting
    * Big Table vs. One-by-One: Easier to see the results in a big table
 * Security of the app - Cait will work on this
+
+# Meeting #7
+
+**Topic:**
+* Weekly Check-in
+
+`Date:` May 20th, 2020 - WebEx
+`Time:` **1:00 pm - 1:21 pm**
+
+Participants: Charmaine, Cait, Elisabeth, and Tara
+
+Discussion:
+* Continuous page or page-by-page
+   * Continuous for now
+* Database - add submitted question/answers with a dictionary as key/value
+* Need Google account from Small Town Center to connect with Firebase
+* Authentication
+   * Log-in credentials for the admin part
+* General admin account if they want to share that with their organization
+* Elisabeth & Tara will work on integrating the iOS and Website with the database
+* Charmaine & Cait will work on integrating the map functions with the survey and make the answers ready for the database
