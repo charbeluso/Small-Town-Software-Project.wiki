@@ -214,3 +214,35 @@ Discussion:
 * General admin account if they want to share that with their organization
 * Elisabeth & Tara will work on integrating the iOS and Website with the database
 * Charmaine & Cait will work on integrating the map functions with the survey and make the answers ready for the database
+
+# Meeting #8
+
+**Topic:**
+* Weekly Check-in
+
+`Date:` May 21st, 2020 - Microsoft Teams Video Call
+`Time:` **1:00 pm - 1: pm**
+
+Participants: Charmaine, Cait, and Elisabeth
+
+Discussion:
+* Cait's Google Sheets
+* Styling 
+   * Ask Leah / Copy from Google Survey
+* Have to look into Maps (this is the hardest part)
+* Elisabeth - Will finish admin page
+* Cait - Will figure out how to let the admin add questions 
+* Charmaine - Look into maps and how to enter data into database
+* Demo to Leah
+
+Goals for the Following Week:
+* Finish Maps
+   * Draw Line Feature
+   * Search Locations
+   * Add Marker to Location
+   * Add Comment to Marker (could just be an additional comment box at the end of the question)
+* Implement Admin Page
+* Connect Database to iOS & Webpage
+* Be Able to Add Questions from Admin Page & Update Surveys
+* Clean Up Code
+* Style Frontend
