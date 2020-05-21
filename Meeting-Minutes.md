@@ -221,7 +221,7 @@ Discussion:
 * Weekly Check-in
 
 `Date:` May 21st, 2020 - Microsoft Teams Video Call
-`Time:` **1:00 pm - 1: pm**
+`Time:` **1:00 pm - 1:42 pm**
 
 Participants: Charmaine, Cait, and Elisabeth
 
