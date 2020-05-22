@@ -246,3 +246,41 @@ Goals for the Following Week:
 * Be Able to Add Questions from Admin Page & Update Surveys
 * Clean Up Code
 * Style Frontend
+
+# Meeting #9
+
+**Topic:**
+* Preliminary Deliverable Demo
+
+`Date:` May 22nd, 2020 - WebEx
+`Time:` **1:00 pm - 1:27 pm**
+
+Participants: Leah, Charmaine, Cait, and Elisabeth
+
+Discussion:
+* 3 members now
+* Cait & Charmaine prototyped what we have on the frontends so far
+* Specific way of the survey to look? 
+   * 1 question at a time
+   * Organization (make it clean and neat)
+   * Space out the questions
+   * Background-color?
+   * Visual clarity of PPT presentation as a reference
+* Leah will double-check if we can host on the website
+   * Check with ITS or make our own domain without a lot of expense
+* Start Page (make it visually appealing)
+   * Disclaimer comment
+   * Intro screen with logo and fun pictures
+   * Introduce them to who we are, ease their mind
+   * Leah will give us an image and text to put on the start page
+* Make sure the user data is readable for the Carl Small Town Center to understand
+
+Work on:
+* Hosting the website
+* Map Features
+* Captcha & Mapbox - Cait will set up a Gmail account 
+* Start Page - Styling
+* Look of Frontend
+* Admin Page
+* Integrating the database
+* User Manual & Documentation for Leah
