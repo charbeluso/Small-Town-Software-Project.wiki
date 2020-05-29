@@ -284,3 +284,33 @@ Work on:
 * Admin Page
 * Integrating the database
 * User Manual & Documentation for Leah
+
+# Meeting #10
+
+**Topic:**
+* Weekly Check-in
+
+`Date:` May 29th, 2020 - WebEx
+`Time:` **1:00 pm - 1:15 pm**
+
+Participants: Leah, Charmaine, and Cait
+
+Discussion:
+* Still working on implementing the map features
+* Need to create a new database from scratch
+* Leah will connect us with Nicolas Harvel in CS for help with the database
+* Leah will find out from ITS if we can host the survey on the website
+* Start Page
+   * Necessary for iOS (disclaimer & introduction)
+   * Not necessary for website (personal preference)
+   * Both the website & the app don't need to look the same
+* Elisabeth has created the admin page, but we need a database to make sure everything works
+* Cait & Charmaine will be starting internships next week, so they will not be able to put as much time into the project, but will still continue with the project
+
+Work On:
+* Styling Frontend
+* Map Features
+* Creating the database
+* Integrating the database
+* Hosting the website
+* User Manual & Documentation for Leah
