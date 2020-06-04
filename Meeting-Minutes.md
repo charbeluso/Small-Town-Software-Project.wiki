@@ -314,3 +314,27 @@ Work On:
 * Integrating the database
 * Hosting the website
 * User Manual & Documentation for Leah
+
+# Meeting #11
+
+**Topic:**
+* Updates
+
+`Date:` June 4th, 2020 - Microsoft Teams Call
+`Time:` **11:00 am - 11:25 am**
+
+Participants: Charmaine, Cait, and Elisabeth
+
+Discussion:
+* Cait and Charmaine worked on the frontend formatting
+* Charmaine demoed the current version of the iOS app
+* iOS End Page: Return to survey homepage button
+* Elisabeth demoed the current version of the Admin Page
+* Charmaine and Cait haven't had a lot of time to work on the app after their internships
+* Elisabeth will try to work on the database and look into Mapbox material
+* Charmaine will put the user manual & other documentation on the drive
+
+What we need: 
+* Database
+* Map Features
+
