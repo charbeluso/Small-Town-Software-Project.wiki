@@ -338,3 +338,17 @@ What we need:
 * Database
 * Map Features
 
+# Meeting #12
+
+**Topic:**
+* Weekly Check-in 
+
+`Date:` June 4th, 2020 - WebEx
+`Time:` **2:00 pm - 2:15 pm**
+
+Participants: Leah, Charmaine, Cait, and Elisabeth
+
+Discussion:
+* Elisabeth demoed the Admin Page
+* Leah will send us an email from ITS about hosting
+* We need a database to connect everything and get it to work
