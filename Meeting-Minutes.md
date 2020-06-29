@@ -352,3 +352,19 @@ Discussion:
 * Elisabeth demoed the Admin Page
 * Leah will send us an email from ITS about hosting
 * We need a database to connect everything and get it to work
+
+# Meeting #13
+
+**Topic:**
+* Weekly Check-in 
+
+`Date:` June 29th, 2020 - Microsoft Teams
+`Time:` **1:00 pm - 1:30 pm**
+
+Participants: Charmaine, Cait, and Elisabeth
+
+Discussion:
+* Ask Leah what kind of data does she want from the maps?
+* Elisabeth will finish connecting the database.
+* Charmaine demoed the map. Needs to finish polylines and refresh view bugs.
+* Cait showed us forms.office.com as an option for the survey.
