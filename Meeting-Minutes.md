@@ -359,7 +359,7 @@ Discussion:
 * Weekly Check-in 
 
 `Date:` June 29th, 2020 - Microsoft Teams
-`Time:` **1:00 pm - 1:30 pm**
+`Time:` **1:00 pm - 1:28 pm**
 
 Participants: Charmaine, Cait, and Elisabeth
 
@@ -373,10 +373,10 @@ Discussion:
 # Meeting #14
 
 **Topic:**
-* Weekly Check-in 
+* Project Update
 
-`Date:` June 29th, 2020 - Microsoft Teams
-`Time:` **1:00 pm - 1:30 pm**
+`Date:` June 30th, 2020 - WebEx 
+`Time:` **1:00 pm - 1:21 pm**
 
 Participants: Leah, Charmaine, Cait, and Elisabeth
 
