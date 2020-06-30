@@ -368,3 +368,36 @@ Discussion:
 * Elisabeth will finish connecting the database.
 * Charmaine demoed the map. Needs to finish polylines and refresh view bugs.
 * Cait showed us forms.office.com as an option for the survey.
+
+
+# Meeting #14
+
+**Topic:**
+* Weekly Check-in 
+
+`Date:` June 29th, 2020 - Microsoft Teams
+`Time:` **1:00 pm - 1:30 pm**
+
+Participants: Leah, Charmaine, Cait, and Elisabeth
+
+Discussion:
+* Showed Leah the Microsoft Forms option & the iOS app map functions
+* Need to sign form
+
+Map Additions: 
+* North Arrow/Compass
+* Markers over key locations (university & other major places)
+
+Map data for the database:
+* Snapshot of the lines
+* Load bike routes on top of each other
+* Longitude & latitude
+
+Next Steps:
+* Fix iOS map quirks 
+* Create Javacript version of the map
+* Add map additions
+* Integrate Map into Microsoft Forms/Link to separate website
+* Connect map data to database
+* Sign form
+* Finish project documentation/technical report/user manual
