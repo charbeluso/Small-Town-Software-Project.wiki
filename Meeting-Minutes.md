@@ -401,3 +401,40 @@ Next Steps:
 * Connect map data to database
 * Sign form
 * Finish project documentation/technical report/user manual
+
+# Meeting #15
+
+**Topic:**
+* Project Update
+
+`Date:` August 13th, 2020 - Microsoft Teams
+`Time:` **11:00 am - 11:15 am**
+
+Participants: Charmaine, Cait, and Elisabeth
+
+Discussion:
+* Charmaine showed Cait & Elisabeth the web-based map with all of the needed map functionalities
+* Charmaine's iMac isn't working so she isn't able to move forward with the iOS app
+* Charmaine will finish project documentation/technical report/user manual
+* Elisabeth will show the final website & Microsoft form 
+* Elisabeth used her own domain. We need to ask Leah about their domain.
+
+Next Steps:
+* Sign form
+* Show Leah the final product and see if she needs anything else
+
+# Meeting #16
+
+**Topic:**
+* Project Update
+
+`Date:` August 14th, 2020 - WebEx
+`Time:` **9:00 am - 9: am**
+
+Participants: Leah, Charmaine, Cait, and Elisabeth
+
+Discussion:
+* 
+
+Next Steps:
+* 
