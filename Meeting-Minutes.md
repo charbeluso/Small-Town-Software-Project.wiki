@@ -429,12 +429,18 @@ Next Steps:
 * Project Update
 
 `Date:` August 14th, 2020 - WebEx
-`Time:` **9:00 am - 9: am**
+`Time:` **9:00 am - 9:15 am**
 
-Participants: Leah, Charmaine, Cait, and Elisabeth
+Participants: Leah and Charmaine
 
 Discussion:
-* 
-
-Next Steps:
-* 
+* Make pins bigger
+* Change the color of the pins/lines/polygons
+* Sign form
+* Elisabeth will make a demo of the website & Microsoft Forms and send to Leah
+* Unsure about using Microsoft forms because of all the work we did on the other website
+* Ensure that they can tailor the survey to different cities, questions, etc.
+* Send product to Leah for her to test it out
+* Finish project documentation/technical report/user manual
+* Ready to wrap up the project
+* Need a domain to host the website
