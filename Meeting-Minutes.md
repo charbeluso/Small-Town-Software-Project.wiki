@@ -444,3 +444,15 @@ Discussion:
 * Finish project documentation/technical report/user manual
 * Ready to wrap up the project
 * Need a domain to host the website
+
+`Date:` September 18th, 2020 - WebEx
+`Time:` **2:00 pm - 2:15 pm**
+
+Participants: Leah, Charmaine, and Elisabeth
+
+Discussion:
+* Sign form
+* Elisabeth will fix database issues & send final product to Charmaine to Demo to Leah next week
+* Elisabeth will make a demo of the website & Microsoft Forms and send to Leah
+* Finish project documentation/technical report/user manual for staff - Information about each file/function
+* Need a domain to host the website
